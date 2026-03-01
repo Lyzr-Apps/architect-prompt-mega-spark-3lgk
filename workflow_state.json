@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "discovery_agent": {
+      "name": "Discovery Agent",
+      "agent_id": "69a451417a1b08cb01c67d44",
+      "has_knowledge_base": true,
+      "rag_id": "69a4511bf572c99c0ffc04b5"
+    },
+    "prd_builder_agent": {
+      "name": "PRD Builder Agent",
+      "agent_id": "69a451dfbab6fd30b1396748",
+      "has_knowledge_base": true,
+      "rag_id": "69a4511bf572c99c0ffc04b5"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "69a4511bf572c99c0ffc04b5",
+    "name": "architect-knowledge-base"
+  }
+}

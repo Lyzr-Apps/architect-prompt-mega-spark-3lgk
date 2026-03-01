@@ -1,0 +1,14 @@
+{
+  "agent_name": "Discovery Agent",
+  "agent_id": "69a451417a1b08cb01c67d44",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69a4511bf572c99c0ffc04b5",
+  "schema": {
+    "message": "string - conversational response to user",
+    "requirements_brief": "object|null - structured requirements brief when discovery is complete",
+    "discovery_complete": "boolean - whether discovery is complete"
+  }
+}

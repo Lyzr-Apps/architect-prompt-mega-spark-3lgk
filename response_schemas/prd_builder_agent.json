@@ -1,0 +1,15 @@
+{
+  "agent_name": "PRD Builder Agent",
+  "agent_id": "69a451dfbab6fd30b1396748",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69a4511bf572c99c0ffc04b5",
+  "schema": {
+    "message": "string - conversational response about PRD",
+    "prd": "object|null - complete PRD document",
+    "updated_sections": "array of strings - sections updated in this iteration",
+    "iteration_number": "integer - current PRD iteration"
+  }
+}

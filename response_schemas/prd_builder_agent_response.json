@@ -1,0 +1,32 @@
+{
+  "agent_name": "PRD Builder Agent",
+  "agent_id": "69a451dfbab6fd30b1396748",
+  "description": "Takes the structured requirements brief from discovery and generates a complete PRD including agent architecture, agents table, workflow visualization, integrations, UI/UX specification. Supports iterative updates via conversational feedback.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "prd": "string",
+    "updated_sections": [
+      "string"
+    ],
+    "iteration_number": "number"
+  },
+  "example_response": {
+    "message": "Conversational response to the user about the PRD generation or update",
+    "prd": "sample",
+    "updated_sections": [
+      "sample string"
+    ],
+    "iteration_number": 0
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

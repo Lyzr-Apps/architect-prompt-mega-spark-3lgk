@@ -1,0 +1,18 @@
+{
+  "agent_name": "Discovery Agent",
+  "agent_id": "69a451417a1b08cb01c67d44",
+  "description": "Conducts an intelligent multi-turn discovery conversation with the user to extract app requirements \u2014 asks about domain, users, workflow, data sources, integrations, and UI preferences. Produces a structured requirements brief at the end of the conversation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "requirements_brief": "string",
+    "discovery_complete": "boolean"
+  },
+  "example_response": {
+    "message": "The conversational response message to the user",
+    "requirements_brief": "sample",
+    "discovery_complete": false
+  }
+}
